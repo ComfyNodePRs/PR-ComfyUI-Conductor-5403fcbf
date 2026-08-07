@@ -1,0 +1,13 @@
+[project]
+name = "comfyui-conductor"
+version = "0.1.0"
+description = "A workflow control center for modern ComfyUI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+
+[project.urls]
+Repository = "https://github.com/Marauberry/ComfyUI-Conductor"
+
+[tool.setuptools]
+py-modules = []
