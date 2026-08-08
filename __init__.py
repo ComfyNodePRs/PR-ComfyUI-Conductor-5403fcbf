@@ -1,3 +1,3 @@
-from .nodes import NODE_CLASS_MAPPINGS
+from .nodes.conductor_test import comfy_entrypoint
 
-__all__ = ["NODE_CLASS_MAPPINGS"]
+__all__ = ["comfy_entrypoint"]
